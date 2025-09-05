@@ -1,0 +1,119 @@
+/* seleciona todas as tags */
+/* Reset css */
+*{ 
+    margin: 0; /* tira o espaco das margens das tags */
+    padding: 0; /* espaco interno */
+    box-sizing: border-box; /* nao permite alterar o pad  */
+}
+body{
+    background-color: #ffe4c4; /*seleciona a cor do fundo*/
+    height: 100vh;/*altura // fullhd: 1929 x 1080 // porcentagem se refere a janela(navegador) usado */
+    display: flex;/*ira alterar a centralizacao do main, porque o main pertence ao body*/
+    /* so funciona as linhas abaixo se usar o flex */
+    justify-content: center; /*neste contexto alinha na horizoltal*/
+    align-items: center; /*neste contexto alinha na vertical*/
+}
+main{
+    display:flex; /*alinha um ao lado do outro*/
+    flex-direction: column; /*direcao dos elemntos*/
+    gap: 10px;/* espaco entre os itens*/
+}
+h1{
+    font-size: 80px; /*Muda o tamanho da fonte*/
+    font-family: cursive; /*muda a fonte, seleciona a primeira fonte do usu[ario sem serifa*/
+    font-weight: 100;/*largura da fonte*/
+    text-align: center; 
+    text-shadow: 2px 2px whitesmoke;
+}
+.galeria{
+    display: grid; /* espacamento em container */
+    grid-template-columns: repeat(3, 0fr);
+    gap: 5px;
+    justify-content: center;    
+}
+p{
+   font-size: 25px; /*Muda o tamanho da fonte*/
+    font-family: cursive; /*muda a fonte, seleciona a primeira fonte do usu[ario sem serifa*/
+    font-weight: 100;/*largura da fonte*/
+    text-align: center; 
+    text-shadow: 2px 2px whitesmoke;
+}
+img{
+    height: 300px;
+    filter: grayscale(100%);
+    border-radius: 50%;
+    
+}
+.oxala{
+    transition: 1s;
+}
+.oxala:hover{
+    filter: grayscale(0%);
+    padding: 10px 10px;
+}
+.xango{
+    transition: 1s;
+}
+.xango:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.oxossi{
+    transition: 1s;
+}
+.oxossi:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 10px;
+}
+.ogum{
+    transition: 1s;
+}
+.ogum:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.omolu{
+    transition: 1s;
+}
+.omolu:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.nana{
+    transition: 1s;
+}
+.nana:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.iansa{
+    transition: 1s;
+}
+.iansa:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.iemanja{
+    transition: 1s;
+}
+.iemanja:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+.Oxum{
+    transition: 1s;
+}
+.Oxum:hover{
+
+    filter: grayscale(0%);
+    padding: 10px 0px;
+}
+
+
